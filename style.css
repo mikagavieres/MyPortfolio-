@@ -1,0 +1,118 @@
+body{
+      background-color: rgba(255, 192, 75, 0.555);
+}
+
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+header nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    justify-content: flex-end; 
+    background-color: rgba(255, 166, 32, 0.664);
+}
+
+ul li a{
+    display: block;
+    text-align:center; 
+    padding: 30px 30px; 
+    text-decoration: none;
+    color: black;
+}
+
+
+ul li a:hover{
+    background-color: rgba(235, 150, 23, 0.89);
+}
+
+div#homePage{
+    padding: 120px;
+    margin: 0;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    gap: 60px;
+}
+
+#aboutMe-btn{
+    background-color: rgb(255, 143, 50);
+    color: white;
+    border: none;
+    padding: 15px 32px;
+    font-size: 1rem;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 10px;
+    transition: background-color 0.3s;
+    
+}
+
+#aboutMe-btn:hover{
+    background-color: rgb(255, 189, 90); 
+    box-shadow:0 8px 16px 0 rgba(248, 145, 28, 0.6)
+}
+
+
+
+div#text-side {
+    flex: 1;
+    max-width: 550px;
+}
+
+div#text-side h1 {
+    margin: 0 0 20px 0;
+    font-size: 2.5rem;
+}
+
+div#text-side p {
+    margin: 0 0 25px 0;
+    line-height: 1.6;
+}
+
+div#img-plate {
+    flex-shrink: 0;
+}
+
+div#img-plate img{
+    width: 400px;
+    height: 500px;
+    border-radius: 30px;
+    object-fit: cover;
+}
+
+#information{
+    background-color: rgb(255, 143, 50);
+    padding: 30px;
+}
+
+#information h1{
+   text-align: center;
+   
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+
+}
+
+.container > div{
+    padding: 30px;
+    background-color: rgb(250, 122, 1);
+}
+
+
+.contact-container{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
